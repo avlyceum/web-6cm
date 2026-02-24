@@ -1,0 +1,86 @@
+:root {
+  --silver: #f5f7fa;
+  --dark-grey: #18191f;
+  --grey: #717171;
+  --primary: #4caf4f;
+  --white: #ffffff;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+header {
+  padding: 22px 0;
+  background-color: var(--silver);
+}
+header > div {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+header nav {
+  display: flex;
+  gap: 50px;
+}
+header nav a {
+  text-decoration: none;
+  color: var(--dark-grey);
+  font-size: 16px;
+  line-height: 24px;
+}
+header nav a.active {
+  font-weight: 500;
+}
+#header-right {
+  display: flex;
+  gap: 14px;
+}
+.button {
+  padding: 10px 20px;
+  background-color: var(--primary);
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--white);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+.button.ghost {
+  background-color: transparent;
+  color: var(--primary);
+}
+.button.large {
+  padding: 14px 32px;
+}
+
+#hero {
+  background-color: var(--silver);
+}
+#hero .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 96px 24px;
+}
+#hero h1 {
+  margin-bottom: 0;
+}
+#hero p {
+  color: var(--grey);
+}
+#hero .button {
+  display: inline-block;
+  margin-top: 32px;
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 76px;
+  font-weight: 600;
+}
+h1 span {
+  color: var(--primary);
+}
